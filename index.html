@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our First New Year ♡ Saurabh & Darshika</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="stars"></canvas><canvas id="fx"></canvas>
+
+<div id="intro">
+  <p class="poem">Somewhere between two places,<br>two hearts are waiting for the same midnight.</p>
+  <h1>Our First New Year Together</h1>
+  <p class="names">SAURABH ♡ DARSHIKA</p>
+  <button id="enter">Enter Our New Year ✨</button>
+</div>
+
+<button id="music" aria-pressed="false">♪ Play music</button>
+<audio id="song" src="assets/music.mp3" loop preload="none"></audio>
+
+<main>
+<section id="midnight">
+  <h2>Waiting for our midnight</h2>
+  <div id="count">00 : 00 : 00</div>
+  <button id="preview" class="ghost">Start a 10-second countdown</button>
+  <div id="hny" hidden>
+    <h2 class="big">HAPPY NEW YEAR, MY BAYKO!</h2>
+    <p>365 new days. 12 new months. I'll keep choosing my Darshika mahji bayko Always & Forever.</p>
+  </div>
+  <button id="celebrate">Celebrate With Me ❤️</button>
+  <p class="msg" id="celebrateMsg" aria-live="polite"></p>
+</section>
+
+<section id="earth">
+  <h2>My world, written in love</h2>
+  <div id="globe"></div>
+  <div><button class="ghost" data-zoom="-1.5" aria-label="Zoom in">＋</button> <button class="ghost" data-zoom="1.5" aria-label="Zoom out">－</button></div>
+  <p class="quote">Different languages. One feeling. One universe. My Baby girl. My Darshika. Mahji Bayko</p>
+</section>
+
+<section>
+  <h2>Every picture holds a story.</h2>
+  <p>Some memories become photographs. Some become a permanent part of our hearts.</p>
+  <div id="gallery"></div>
+</section>
+
+<section>
+  <h2>My wishes for us.</h2>
+  <ul id="wishes"></ul>
+  <p class="quote">No matter what this year brings, I want us to keep choosing each other.</p>
+</section>
+
+<section>
+  <h2>Our love, so far</h2>
+  <ol id="timeline"></ol>
+</section>
+
+<section>
+  <h2>Little things, from me to you</h2>
+  <div class="row"><button id="kiss">Send a Kiss</button><button id="hug">A Hug for You</button></div>
+  <svg id="embrace" viewBox="0 0 200 150" aria-label="Two people embracing">
+    <circle class="a" cx="82" cy="40" r="20"/><circle class="b" cx="118" cy="48" r="18"/>
+    <path class="a" d="M45 145C45 90 60 65 90 65S118 100 112 145"/>
+    <path class="b" d="M155 145C155 95 140 72 112 72S84 105 90 145"/>
+    <path class="a" d="M70 88Q105 125 142 95"/><path class="b" d="M132 92Q100 112 66 105"/>
+  </svg>
+  <p class="msg" id="loveMsg" aria-live="polite"></p>
+  <h3>Make a Wish Together</h3>
+  <div class="row"><input id="wishInput" maxlength="160" placeholder="Your New Year wish, Bayko"><button id="wishBtn">Make a Wish</button></div>
+  <p class="quote" id="wishOut" aria-live="polite"></p>
+  <button id="secret" aria-label="A hidden surprise">♥</button>
+  <p class="msg" id="secretMsg" aria-live="polite"></p>
+</section>
+
+<section>
+  <article id="letter">
+<h2>A Letter From Your Laddoo</h2>
+<p>To my Darshika, my Bayko,</p>
+<p>Happy New Year, my love. ❤️</p>
+<p>I wish I could be right there with you tonight. I wish I could hold your hand, look into your eyes when the clock turns twelve, hug you tightly and welcome this new year with you.</p>
+<p>But even though you're at Maheri and we're celebrating from two different places, I want you to know something: distance cannot take away the happiness of having you in my life.</p>
+<p>This is our first New Year together, and I want it to be the beginning of countless beautiful years.</p>
+<p>Before you came into my life, I never knew that one person could make ordinary moments feel so magical. Your smile, your expressions, your little talks, your habits and your childish moments and the way you make me feel loved mean more to me than I can explain.</p>
+<p>I don't know everything this year will bring. There may be difficult days, misunderstandings and challenges. But I want us to keep learning, understanding, respecting and supporting each other.</p>
+<p>I want to celebrate your achievements, comfort you on difficult days, laugh with you over silly things, listen to your stories and be there beside you.</p>
+<p>My biggest wish is that your dreams come true, that you always have reasons to smile and that we grow into better versions of ourselves together.</p>
+<p>And someday, I don't want to welcome another New Year through a screen. I want to sit beside you, hold your hand, watch the fireworks together and tell you how lucky I am to have you.</p>
+<p>Until that day, remember that wherever you are, there's a Laddoo who is thinking about you.</p>
+<p>I love you, Bayko sooooo much till ∞.</p>
+<p>Not just for this year. Not just for the beautiful days. But for all the ordinary days, difficult days, adventures and beautiful chapters that are still waiting for us.</p>
+<p>Here's to our first New Year, and to every New Year after this.</p>
+<p>Forever yours,</p>
+<p>Your Laddoo,<br>❤️</p>
+  </article>
+  <p class="names">ONE HEART. TWO PLACES. ONE FOREVER.</p>
+</section>
+
+<section id="finale">
+  <h2 class="big">Here's to our first of many, Bayko.</h2>
+  <p class="quote">I LOVE YOU, ∞ majhi Babuuuudi. ❤️</p>
+  <div class="heart">♥</div>
+</section>
+</main>
+<dialog id="viewer"><img alt=""><p></p><form method="dialog"><button>Close</button></form></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

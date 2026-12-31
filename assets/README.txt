@@ -1,0 +1,1 @@
+Put photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg and music.mp3 in this folder.
